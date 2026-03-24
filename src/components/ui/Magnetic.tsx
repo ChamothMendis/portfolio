@@ -51,7 +51,6 @@ export function Magnetic({
   };
 
   return (
-    // @ts-expect-error dynamic tag
     <Tag {...props} data-hover>
       <motion.span
         animate={{ x: pos.x, y: pos.y }}
